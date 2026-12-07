@@ -126,6 +126,7 @@ This repository helps me:
 | [0137-single-number-ii](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0137-single-number-ii) |
 | [0162-find-peak-element](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0268-missing-number) |
@@ -175,6 +176,7 @@ This repository helps me:
 | [0001-two-sum](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0347-top-k-frequent-elements) |
@@ -301,6 +303,7 @@ This repository helps me:
 | [0016-3sum-closest](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Harshendra-45/DSA-in-Python/tree/master/0347-top-k-frequent-elements) |
