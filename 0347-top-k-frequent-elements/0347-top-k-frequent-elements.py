@@ -1,20 +1,14 @@
-class Solution(object):
-    def topKFrequent(self, nums, k):
-        y = dict()
+class Solution:
+    def topKFrequent(self, nums: list[int], k: int) -> list[int]:
+        group = {}
         for i in nums:
-            if i in y:
-                y[i]+=1
-            else: 
-                y[i]=1
-        ans=[]
-        c = []
-        for j,v in y.items():
-            c.append(v)
-        c.sort(reverse=True)
-        c=c[:k]
-        for j,v in y.items():
-            if v in c:
-                ans.append(j)
-        return ans
+            group[i] = group.get(i, 0) + 1
+        result = sorted(
+        group.items(),
+        key=lambda x: x[1],
+        reverse=True)
+        ans = []
+        for i in range(k):
+            ans.append(result[i][0])
 
-    
+        return ans
